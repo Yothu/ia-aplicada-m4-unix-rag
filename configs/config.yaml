@@ -2,6 +2,7 @@ seed: 42
 dataset:
   name: "cqadupstack"
   subforum: "unix"
+  hf_dataset: "mteb/cqadupstack-unix"
   url: "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/cqadupstack.zip"
   held_out_regex: '\b(ssh|sshd|scp|sftp|iptables|ufw|nmap|tcpdump|apt|apt-get|dpkg|yum|rpm|pacman|brew|vim|vi|nvim|emacs|nano|git|svn|mercurial|cron|crontab|systemd|systemctl|init\.d|zsh|csh|tcsh|fish)\b'
 
@@ -12,8 +13,11 @@ splits:
 
 baseline:
   type: "bm25"
+  tau_bm25: 31.0871
 
 proposal_rag:
   embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+  cosine_tau: 0.6137
   llm_model: "Qwen/Qwen2.5-3B-Instruct"
+  max_new_tokens: 48
   top_k: 5

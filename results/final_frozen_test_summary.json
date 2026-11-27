@@ -1,0 +1,32 @@
+{
+  "frozen_test_sha256": "decc77b8a8ef3745a09b2d34bb5b410613638fc720e96dbd9406601a6a6150bb",
+  "bm25_baseline": {
+    "citation_abstention_acc": 0.3082,
+    "ndcg_at_10": 0.3346,
+    "abstention_f1": 0.3577,
+    "median_ms": 135.1,
+    "p95_ms": 451.1
+  },
+  "dense_cosine_gate_only": {
+    "citation_abstention_acc": 0.3419,
+    "ndcg_at_10": 0.4413,
+    "abstention_f1": 0.4388,
+    "median_ms": 12.9,
+    "p95_ms": 18.1
+  },
+  "dense_gate_plus_qwen_summary": {
+    "citation_abstention_acc": 0.3419,
+    "ndcg_at_10": 0.4413,
+    "abstention_f1": 0.4388,
+    "median_ms": 4138.7,
+    "p95_ms": 4818.3
+  },
+  "bootstrap_95ci_delta_acc": [
+    -0.0119,
+    0.0755
+  ],
+  "bootstrap_95ci_delta_ndcg10": [
+    0.0709,
+    0.1434
+  ]
+}

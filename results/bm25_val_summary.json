@@ -1,0 +1,10 @@
+{
+  "citation_abstention_acc": 0.2505,
+  "ndcg_at_10": 0.2507,
+  "abstention_f1": 0.3351,
+  "best_tau": 31.0871,
+  "median_ms": 128.26,
+  "p95_ms": 671.25,
+  "build_sec": 21.76,
+  "ram_delta_mb": 297.6
+}

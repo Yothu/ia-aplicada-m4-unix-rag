@@ -1,0 +1,11 @@
+{
+  "citation_abstention_acc": 0.34,
+  "ndcg_at_10": 0.4338,
+  "abstention_f1": 0.3801,
+  "abstention_precision": 0.2642,
+  "abstention_recall": 0.6771,
+  "best_ce_tau": 3.5011,
+  "median_total_ms": 63.69,
+  "p95_total_ms": 118.33,
+  "faiss_index_ram_mb": 53.11
+}
